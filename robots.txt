@@ -1,0 +1,6 @@
+User-agent: *
+
+Disallow: 
+
+Sitemap: https://rkchpatna.com/sitemap.xml
+Sitemap: https://www.rkchpatna.com/blog-sitemap.php

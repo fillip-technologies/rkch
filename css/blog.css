@@ -1,0 +1,53 @@
+/* Blog list (blog.php) and blog post (blog-post.php) styles. Also used inside the admin editor. */
+
+.rk-blog{padding:55px 0;color:#333}
+.rk-blog *{box-sizing:border-box}
+.rk-blog-wrap{max-width:1140px;margin:auto;padding:0 20px}
+.rk-blog-heading{text-align:center;margin-bottom:35px}
+.rk-blog-heading h1{font-size:clamp(28px,4vw,42px);line-height:1.25;margin:0 0 15px}
+.rk-blog-heading p{color:#666;line-height:1.7}
+
+/* List of posts */
+.rk-blog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.rk-blog-card{border:1px solid #e7e7e7;border-radius:12px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 6px 22px #00000008}
+.rk-blog-image{width:100%;height:260px;object-fit:cover;display:block;background:#f5f5f5}
+.rk-blog-card-body{padding:28px;display:flex;flex-direction:column;flex:1}
+.rk-blog-card h2{font-size:25px;line-height:1.4;margin:0 0 15px}
+.rk-blog-card h2 a{color:#222;text-decoration:none}
+.rk-blog-card p{line-height:1.8;color:#666;margin-bottom:24px}
+.rk-blog-link{display:inline-block;background:#8b0000;color:#fff!important;padding:12px 23px;border-radius:6px;text-decoration:none;align-self:flex-start;margin-top:auto}
+.rk-blog-link:hover{background:#640000}
+.rk-blog a:focus-visible{outline:3px solid #1576b8;outline-offset:4px}
+.rk-blog-empty{text-align:center;color:#666;padding:30px 0}
+
+.rk-blog-pages{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:40px;padding:0;list-style:none}
+.rk-blog-pages a,.rk-blog-pages span{display:inline-block;min-width:44px;padding:10px 14px;border:1px solid #ddd;border-radius:6px;text-align:center;text-decoration:none;color:#8b0000}
+.rk-blog-pages span[aria-current]{background:#8b0000;border-color:#8b0000;color:#fff}
+
+/* Single post */
+.rk-blog-article{max-width:900px;margin:auto}
+.rk-blog-cover{width:100%;max-height:500px;object-fit:cover;border-radius:10px;display:block;margin:28px 0 36px}
+.rk-blog-content{font-size:17px;line-height:1.85}
+.rk-blog-content h2{font-size:28px;margin:38px 0 18px;line-height:1.35}
+.rk-blog-content h3{font-size:23px;margin:30px 0 15px;line-height:1.4}
+.rk-blog-content h4{font-size:20px;margin:26px 0 12px;line-height:1.4}
+.rk-blog-content p{margin:0 0 18px}
+.rk-blog-content ul,.rk-blog-content ol{padding-left:25px;margin-bottom:24px}
+.rk-blog-content li{margin-bottom:9px}
+.rk-blog-content a{color:#8b0000}
+.rk-blog-content img{max-width:100%;height:auto;border-radius:8px}
+.rk-blog-content table{width:100%;border-collapse:collapse;margin:0 0 24px}
+.rk-blog-content th,.rk-blog-content td{border:1px solid #ddd;padding:10px;vertical-align:top}
+.rk-blog-content th{background:#f7f7f7}
+.rk-blog-back{display:inline-block;color:#8b0000;margin-bottom:25px}
+.rk-blog-related{border-top:1px solid #ddd;margin-top:45px;padding-top:25px}
+.rk-blog-related a{color:#8b0000}
+.rk-blog-preview{background:#fff3cd;border:1px solid #ffe08a;color:#664d03;border-radius:8px;padding:12px 16px;margin-bottom:25px}
+
+@media(max-width:650px){
+.rk-blog-grid{grid-template-columns:1fr}
+.rk-blog-card-body{padding:22px}
+.rk-blog-image{height:220px}
+.rk-blog{padding:35px 0}
+.rk-blog-content h2{font-size:25px}
+}

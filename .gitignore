@@ -1,0 +1,5 @@
+# Videos are too large for GitHub; upload them to the server separately
+*.mov
+*.MOV
+*.mp4
+*.MP4
